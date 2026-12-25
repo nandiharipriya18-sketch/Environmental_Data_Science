@@ -19,4 +19,4 @@ Course: Fundamentals of Environmental Data Science
 - Python
 - Jupyter Notebook
 - Git
-- GitHub# Evironmental Data Science 
+- GitHub
